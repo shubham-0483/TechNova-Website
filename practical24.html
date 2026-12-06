@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechNova - A university technology festival featuring coding, innovation and creativity.">
+
+    <title>TechNova | University Tech Fest</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0b0b14;
+            color: #f5f5f5;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background: #11111f;
+        }
+
+        .navbar-brand {
+            color: #a78bfa !important;
+            font-weight: bold;
+            font-size: 25px;
+        }
+
+        .nav-link {
+            color: #ddd !important;
+            margin-left: 15px;
+        }
+
+        .nav-link:hover {
+            color: #a78bfa !important;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible {
+            outline: 2px solid #a78bfa;
+            outline-offset: 3px;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #15152c, #32135b);
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 7vw, 75px);
+            font-weight: bold;
+        }
+
+        .highlight {
+            color: #a78bfa;
+        }
+
+        .section-title {
+            color: #a78bfa;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .event-card {
+            background: #171727;
+            border: 1px solid #30304a;
+            border-radius: 14px;
+            padding: 28px;
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .event-card:hover {
+            transform: translateY(-8px);
+            border-color: #a78bfa;
+        }
+
+        .event-card p {
+            color: #c5c5d5;
+        }
+
+        .schedule {
+            background: #121221;
+        }
+
+        .schedule-item {
+            border-left: 3px solid #a78bfa;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            background: #1b1b2c;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .register {
+            background: linear-gradient(135deg, #241342, #15152c);
+        }
+
+        .form-control {
+            background: #171727;
+            color: white;
+            border: 1px solid #44445c;
+            padding: 12px;
+        }
+
+        .form-control::placeholder {
+            color: #aaa;
+        }
+
+        .form-control:focus {
+            background: #171727;
+            color: white;
+            border-color: #a78bfa;
+            box-shadow: 0 0 0 0.2rem rgba(167, 139, 250, 0.2);
+        }
+
+        .btn-custom {
+            background: #8b5cf6;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+        }
+
+        .btn-custom:hover {
+            background: #6d28d9;
+            color: white;
+        }
+
+        footer {
+            background: #11111f;
+            color: #aaa;
+        }
+
+        footer a {
+            color: #a78bfa;
+            text-decoration: none;
+        }
+
+        @media (max-width: 576px) {
+            .hero {
+                min-height: 70vh;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand">
+        <div class="container">
+            <a class="navbar-brand" href="#home">TechNova.</a>
+
+            <div class="navbar-nav ms-auto flex-row flex-wrap">
+                <a class="nav-link" href="#about">About</a>
+                <a class="nav-link" href="#events">Events</a>
+                <a class="nav-link" href="#schedule">Schedule</a>
+                <a class="nav-link" href="#register">Register</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <p class="highlight fw-bold">THE FUTURE STARTS HERE</p>
+
+                <h1>
+                    Innovate.<br>
+                    Create.<br>
+                    <span class="highlight">Dominate.</span>
+                </h1>
+
+                <p class="lead mt-3">
+                    Welcome to TechNova 2026 — a celebration of
+                    technology, creativity and innovation.
+                </p>
+
+                <a href="#events" class="btn btn-custom mt-3">
+                    Explore Events
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="py-5" id="about">
+            <div class="container text-center">
+                <h2 class="section-title">About TechNova</h2>
+
+                <p class="mx-auto" style="max-width: 750px;">
+                    TechNova is a university technology festival where
+                    students come together to showcase their technical
+                    knowledge, creativity and problem-solving skills.
+                    Experience exciting competitions, teamwork and innovation.
+                </p>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section class="py-5" id="events">
+            <div class="container">
+                <h2 class="section-title text-center">Our Events</h2>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <article class="event-card">
+                            <h3>💻 Hackathon</h3>
+                            <p>
+                                Build creative solutions to real-world
+                                problems through teamwork and coding.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="event-card">
+                            <h3>🤖 Robotics</h3>
+                            <p>
+                                Explore robotics, automation and
+                                innovative engineering challenges.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="event-card">
+                            <h3>🎮 Gaming Arena</h3>
+                            <p>
+                                Compete with fellow students in exciting
+                                gaming challenges.
+                            </p>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule Section -->
+        <section class="schedule py-5" id="schedule">
+            <div class="container">
+                <h2 class="section-title text-center">Event Schedule</h2>
+
+                <div class="mx-auto" style="max-width: 650px;">
+
+                    <div class="schedule-item">
+                        <h4>09:00 AM – Opening Ceremony</h4>
+                        <p class="mb-0">Welcome and introduction to TechNova.</p>
+                    </div>
+
+                    <div class="schedule-item">
+                        <h4>11:00 AM – Technical Events</h4>
+                        <p class="mb-0">Hackathon and robotics competitions.</p>
+                    </div>
+
+                    <div class="schedule-item">
+                        <h4>02:00 PM – Gaming Arena</h4>
+                        <p class="mb-0">Gaming competitions and challenges.</p>
+                    </div>
+
+                    <div class="schedule-item">
+                        <h4>05:00 PM – Closing Ceremony</h4>
+                        <p class="mb-0">Results, awards and celebration.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Section -->
+        <section class="register py-5" id="register">
+            <div class="container">
+                <h2 class="section-title text-center">
+                    Register for TechNova
+                </h2>
+
+                <form class="mx-auto" style="max-width: 550px;">
+
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" id="name" class="form-control"
+                            placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" class="form-control"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="event" class="form-label">Choose Event</label>
+                        <select id="event" class="form-control" required>
+                            <option value="">Select an event</option>
+                            <option>Hackathon</option>
+                            <option>Robotics</option>
+                            <option>Gaming Arena</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-custom w-100">
+                        Submit Registration
+                    </button>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-4 text-center">
+        <div class="container">
+            <h4 class="highlight">TechNova 2026</h4>
+            <p>Where Ideas Become Innovation.</p>
+            <p>
+                <a href="#home">Back to Top</a>
+            </p>
+            <p class="mb-0">
+                &copy; 2026 TechNova. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
